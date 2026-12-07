@@ -1,0 +1,87 @@
+Package: saqr-apps
+Version: 3.0.1
+Architecture: all
+Maintainer: Dr/ Yahia Zakaria Elrefaay <saqr.os.linux@proton.me>
+Depends: saqr-branding, python3, python3-pyqt6, sudo, apt, xdg-utils
+Recommends: libnotify-bin, policykit-1 | polkitd, konsole, plasma-discover, timeshift, flatpak, fastfetch, pciutils
+Priority: optional
+Section: admin
+Filename: pool/main/s/saqr-apps/saqr-apps_3.0.1_all.deb
+Size: 101276
+SHA256: 23e9b2a01ce33c473bc21cecff89164b158d9986ca3deabdcf47f1f1ad0548d7
+SHA1: 5af084c82a55acc07a82439651b560e6757d4c7f
+MD5sum: fb0be9171dedbeb6fece4ff4c8c706bb
+Description: Saqr OS own tools
+ saqr          - one simple command to update, install, clean and repair
+ saqr-welcome  - the bilingual (Arabic/English) welcome centre
+
+Package: saqr-archive-keyring
+Version: 3.0.1
+Architecture: all
+Maintainer: Dr/ Yahia Zakaria Elrefaay <saqr.os.linux@proton.me>
+Priority: important
+Section: misc
+Filename: pool/main/s/saqr-archive-keyring/saqr-archive-keyring_3.0.1_all.deb
+Size: 4360
+SHA256: edb5d1fca2023ddfda6fee5f41509b34797bf81a45d9ea6f95834be96a568375
+SHA1: fca1d01d69ef1d2369435e85bda09485abd37a58
+MD5sum: be27cdc646c8b0cb30384f5548d34a8f
+Description: Saqr OS repository signing key and source
+ Public key of the official Saqr OS APT repository (https://saqr-linux.github.io/apt),
+ so updates of the saqr-* packages are verified before they are installed.
+ Only packages named saqr-* are accepted from this repository; everything
+ else keeps coming from the Debian base.
+
+Package: saqr-branding
+Version: 3.0.1
+Architecture: all
+Maintainer: Dr/ Yahia Zakaria Elrefaay <saqr.os.linux@proton.me>
+Depends: plymouth, plymouth-themes, base-files
+Recommends: sddm-theme-breeze
+Priority: optional
+Section: misc
+Filename: pool/main/s/saqr-branding/saqr-branding_3.0.1_all.deb
+Size: 911260
+SHA256: 8c6198a0c1b9edaa1c3e909b52a0178e010fb6f41ab4a817dfe95f53fd987d7c
+SHA1: 90fb1a20fa578c66bf3f7dd60a3a25b8dad392dc
+MD5sum: cec9419aac463dbbc44bfd3d3448c7aa
+Description: Saqr OS identity
+ System name, logos, wallpapers, boot splash, GRUB theme, login screen
+ and installer branding for Saqr OS.
+
+Package: saqr-desktop
+Version: 3.0.1
+Architecture: all
+Maintainer: Dr/ Yahia Zakaria Elrefaay <saqr.os.linux@proton.me>
+Depends: saqr-branding, plasma-workspace, breeze
+Recommends: fastfetch, unattended-upgrades
+Priority: optional
+Section: kde
+Filename: pool/main/s/saqr-desktop/saqr-desktop_3.0.1_all.deb
+Size: 23180024
+SHA256: e1b520dd9c60dfac57a0e71d3e2d9ae780301d09a7a7e8b3c461c722388b9d9b
+SHA1: 20d3beb1f6e51ad660cee6a4ebe8af9ccf5aea8c
+MD5sum: 368c36aa212a6771eb7fd9a903800a15
+Description: Saqr OS desktop look and defaults
+ Saqr Dark / Saqr Light global themes, colour schemes, panel layout,
+ login splash, Arabic keyboard defaults and automatic security updates.
+
+Package: saqr-shield
+Version: 3.0.1
+Architecture: all
+Maintainer: Dr/ Yahia Zakaria Elrefaay <saqr.os.linux@proton.me>
+Depends: saqr-apps, python3, python3-pyqt6, apparmor, ufw, libpam-pwquality, procps, kmod, cryptsetup, util-linux, policykit-1 | polkitd
+Recommends: apparmor-utils, apparmor-profiles, apparmor-profiles-extra, auditd, aide, aide-common, usbguard, fail2ban, lynis, debsums, mokutil, needrestart, gocryptfs, gnupg, age, systemd-cryptsetup, tpm2-tools, udisks2, wireshark, btrfs-progs, exfatprogs, dosfstools, coreutils
+Priority: optional
+Section: admin
+Filename: pool/main/s/saqr-shield/saqr-shield_3.0.1_all.deb
+Size: 35396
+SHA256: 4ddcff634515aa9bfb5c9166437927afeed9d750281576d0f7dee98d77c90294
+SHA1: bf68db9e6c70ff9044700e7fbefaab06cc8d1452
+MD5sum: bbad5293e7a7d66ad8c25552ee68b79c
+Description: Horus Shield — security hardening for Saqr OS
+ Kernel, network and login hardening with three levels (standard, high, max),
+ file-integrity monitoring, USB device control and a scored security audit.
+ Includes Horus Vault (encryption) and Horus Eye (ports & connections).
+ Manage it with "saqr-shield" or the Control Centre.
+

@@ -1,0 +1,7 @@
+Archive: stable
+Version: 3.0.1
+Component: main
+Origin: Saqr OS
+Label: Saqr OS
+Architecture: arm64
+Description: Saqr OS — official packages (Horus Shield)
