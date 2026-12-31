@@ -1,0 +1,58 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Saqr OS
+Label: Saqr OS
+Suite: stable
+Codename: saqr
+Version: 3.0.2
+Date: Thu, 31 Dec 2026 22:48:12 UTC
+Architectures: amd64 arm64 armhf
+Components: main
+Description: Saqr OS — official packages (Horus Shield)
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-amd64/Packages.gz
+ 077aa0b8589fbecc6c3181b5226ebbe0 156 main/binary-amd64/Release
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-arm64/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-arm64/Packages.gz
+ b458915cbce7fbf50a575ecbf4db56fd 156 main/binary-arm64/Release
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-armhf/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-armhf/Packages.gz
+ 547ae2c58855a898f8a716368e1c8935 156 main/binary-armhf/Release
+SHA1:
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-amd64/Packages.gz
+ 68bc65647e0d1757e41e7308cdb316492599edcb 156 main/binary-amd64/Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-arm64/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-arm64/Packages.gz
+ e2f14b8f03dc7f0b077ff6bc88fabe408645b0f5 156 main/binary-arm64/Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-armhf/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-armhf/Packages.gz
+ b692f37102b0594a80099543164ca8542d07a8d1 156 main/binary-armhf/Release
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-amd64/Packages.gz
+ 096eb58090c91d3aee7a90823efa97dde548e0d45d169055995c7f0153693a5a 156 main/binary-amd64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-arm64/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-arm64/Packages.gz
+ 7d9ce1cbb845fa87afe07ca54fb1aa3c3bb0dd4e79c401d24479aebd7f19c54c 156 main/binary-arm64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-armhf/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-armhf/Packages.gz
+ 2589ffda48515536da0907dc2ad3be6ac2b6e478c2a7eb881119eac55d1dbac5 156 main/binary-armhf/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEErcA5/XoeEWmN+ITBlqFPUDOwNSkFAms227sACgkQlqFPUDOw
+NSkbgQ/9Hq0Zkufjmuzvif4BQulFVaNFKfzacVWka/pOr4dAYWpZAAVeJ5QVBjjU
+QFYkWnVvocl0XuBNbuM1hmA3NtbzUZUicaT7xmvVka/jeRTGO4LJRWKRpAQ1qSmo
+q5cHJHbZSrtbJ3ZDczhLKY6vT8IDVq+X3xHl2XlRHd6GzY3rihSqHUla8YTQeM2L
+Vlzh560ygUqXz1uduGpPCyCD3MuulvF4wmnrrjt/IPDIkqcTkSEWFUTrgdl069iC
+qU/TYwz1gSFiWShsG6mSuBTrBHluEflCNyN0hYt2wiWSbTJazrRAvhXg+w7YAbGY
+DHRsUhdO6hMfJD6OaJXzULbyNT1wq+HhMbjkp9R4DaAcMEDPJysHm+YserUCriAN
+zM6hNmYvOIH9IGGnrnYovmZ41ORFBaMW1kDy/gwYQLvCuTHBIsOe3ruNcuxEBT1i
+exkq64RNukM5vZwxBTYk+JqjRSVAbhzk8/AuGoMwGl2rcxmy1xkdu2PK4fZNCS7J
+w98XNQe93BNkqyNf+fTtuanKTUPYkd+9R5GfjZZxXlVfE8BehICENYct+ZRh1jQ3
+ns/I4/z2xIF5ieRHMb/XTSC4k60Ry1DQpT0y2+res5FgdJ63NsFR07o3thQ0nJXI
+fGVUa28Jqkd9n0XsJ0ypaT/63Hv1PlQ1G0FGrN0Myq8lCVbR+mg=
+=h8Nl
+-----END PGP SIGNATURE-----
